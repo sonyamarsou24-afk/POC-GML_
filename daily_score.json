@@ -1,0 +1,9 @@
+{
+    "harsh_braking_count": 1,
+    "events": [
+        {
+            "timestamp": "1678880005",
+            "acc_y": -3.45
+        }
+    ]
+}
